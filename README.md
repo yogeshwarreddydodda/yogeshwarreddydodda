@@ -1,16 +1,26 @@
-## Hi there 👋
+# Yogeshwar Reddy Dodda
 
-<!--
-**yogeshwarreddydodda/yogeshwarreddydodda** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+MBA in Business Analytics student at the University of East London, with a background in Computer Science and Data Science.
 
-Here are some ideas to get you started:
+## Education
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **MBA in Business Analytics** — University of East London, Docklands (2026–2028, with placement)
+- **B.Tech in Computer Science and Engineering (Data Science)** — GITAM University, Hyderabad (2020–2025)
+
+## Skills
+
+- Business analytics
+- Data science
+- Python
+- SQL
+- Tableau
+
+## Projects
+
+- **Face Emotion Recognition** — undergraduate capstone project
+- **Face Name Finder** — individual project
+- **Find Your Keys** — IoT project
+
+## Goal
+
+To build a career combining data science and business analytics, and in the long term to run a business in this space.
