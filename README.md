@@ -1,4 +1,6 @@
-# Yogeshwar Reddy Dodda
+# The Data Ghost 👻
+
+## Yogeshwar Reddy Dodda
 
 MBA in Business Analytics student at the University of East London, with a background in Computer Science and Data Science.
 
